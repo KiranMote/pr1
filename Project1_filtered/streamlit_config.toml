@@ -1,0 +1,32 @@
+# Streamlit Configuration File
+# Place this as .streamlit/config.toml to customize Streamlit behavior
+
+[theme]
+primaryColor = "#0066CC"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F0F2F6"
+textColor = "#262730"
+font = "sans serif"
+
+[client]
+showErrorDetails = true
+maxUploadSize = 200
+toolbarMode = "auto"
+
+[server]
+port = 8501
+headless = true
+runOnSave = true
+maxUploadSize = 200
+
+[logger]
+level = "info"
+messageFormat = "%(asctime)s - %(levelname)s - %(message)s"
+
+[browser]
+gatherUsageStats = false
+serverAddress = "localhost"
+
+[deprecation]
+showPyplotGlobalUse = false
+showfileUploaderEncoding = false
